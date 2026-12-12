@@ -352,13 +352,33 @@ body {
   border: 1px solid #dce8e6;
   border-radius: 13px;
   padding: 12px 14px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 10px;
 }
-.hosp-name { font-weight: 700; font-size: 15px; color: #102a2e; }
-.hosp-meta { font-size: 13px; color: #4a6368; margin-top: 2px; }
+.hosp-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px 8px;
+}
+.hosp-name { font-weight: 700; font-size: 15px; color: #102a2e; flex: 1 1 150px; word-break: keep-all; }
+.hosp-addr { font-size: 12.5px; color: #3f5c61; margin-top: 4px; line-height: 1.45; word-break: keep-all; }
+.subway-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; }
+.subway-ico { font-size: 12px; line-height: 1; }
+.stn-group { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+.line-pill {
+  display: inline-block;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 999px;
+  line-height: 1.5;
+  letter-spacing: -0.2px;
+  white-space: nowrap;
+}
+.stn-name { font-size: 12.5px; font-weight: 700; color: #1d3d42; white-space: nowrap; }
+.stn-dist { font-size: 11px; color: #6d8589; white-space: nowrap; }
+.hosp-note { font-size: 11.5px; color: #6d8589; margin-top: 5px; }
+.sec-desc { font-size: 14px; margin: 0 0 10px; color: #36505a; }
 .call-btn {
   display: inline-block;
   background: #e6f4f1;
@@ -369,7 +389,10 @@ body {
   padding: 7px 11px;
   border-radius: 10px;
   white-space: nowrap;
+  flex: 0 0 auto;
 }
+[dir="rtl"] .hosp-addr,
+[dir="rtl"] .subway-row { text-align: right; }
 .footer-card {
   margin-top: 20px;
   background: #0f4c5c;
