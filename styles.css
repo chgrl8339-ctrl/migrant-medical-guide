@@ -361,8 +361,8 @@ body {
   gap: 6px 8px;
 }
 .hosp-name { font-weight: 700; font-size: 15px; color: #102a2e; flex: 1 1 150px; word-break: keep-all; }
-.hosp-addr { font-size: 12.5px; color: #3f5c61; margin-top: 4px; line-height: 1.45; word-break: keep-all; }
-.subway-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; }
+.hosp-addr { font-size: 12.5px; color: #3f5c61; margin-top: 4px; line-height: 1.45; word-break: keep-all; direction: ltr; }
+.subway-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 7px; direction: ltr; }
 .subway-ico { font-size: 12px; line-height: 1; }
 .stn-group { display: inline-flex; align-items: center; gap: 4px; flex-wrap: wrap; }
 .line-pill {
@@ -391,8 +391,8 @@ body {
   white-space: nowrap;
   flex: 0 0 auto;
 }
-[dir="rtl"] .hosp-addr,
-[dir="rtl"] .subway-row { text-align: right; }
+[dir="rtl"] .hosp-addr { text-align: right; }
+[dir="rtl"] .subway-row { justify-content: flex-end; }
 .footer-card {
   margin-top: 20px;
   background: #0f4c5c;
