@@ -60,6 +60,7 @@
       addr + stHtml(o.st) + note + "</div>";
   }
 
+  var TAP_HINT = {"mn":"👇 Дарж дэлгэрэнгүй шалгана уу","ko":"👇 항목을 눌러서 확인하세요","en":"👇 Tap each tab to check","vi":"👇 Chạm từng mục để xem","ru":"👇 Нажмите на раздел, чтобы проверить","my":"👇 အသေးစိတ် ကြည့်ရန် နှိပ်ပါ","bn":"👇 দেখতে প্রতিটি ট্যাবে ট্যাপ করুন","uz":"👇 Tekshirish uchun boʻlimga bosing","ur":"👇 دیکھنے کے لیے ہر ٹیب پر ٹیپ کریں","th":"👇 แตะแต่ละหัวข้อเพื่อตรวจสอบ","km":"👇 ចុចលើផ្នែកនីមួយៗដើម្បីពិនិត្យ","tl":"👇 Pindutin ang bawat tab para tingnan"};
   function render() {
     var t = T[lang];
     document.documentElement.lang = lang;
@@ -105,9 +106,9 @@
     }
 
     document.getElementById("app").innerHTML =
-      '<div class="topbar"><a class="fb-badge" href="' + t.badgeUrl + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a><div class="lang-switch">' + langBtns + "</div></div>" +
+      '<div class="topbar"><a class="fb-badge" href="' + t.badgeUrl + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a><div class="lang-hint">Tap a flag to change language 👇</div><div class="lang-switch">' + langBtns + "</div></div>" +
       '<div class="hero"><h1>' + esc(t.title) + "</h1><p>" + esc(t.sub) + "</p></div>" +
-      '<div class="tabs">' + tabBtns + "</div>" +
+      '<div class="tap-hint">' + (TAP_HINT[lang] || TAP_HINT.en) + '</div><div class="tabs">' + tabBtns + "</div>" +
       body +
       '<div class="footer-card"><div style="font-size:13px;opacity:0.9;margin-bottom:8px">' + esc(t.footerT) + '</div><a href="' + t.badgeUrl + '" target="_blank" rel="noopener">' + esc(t.footerBtn) + "</a></div>";
 
